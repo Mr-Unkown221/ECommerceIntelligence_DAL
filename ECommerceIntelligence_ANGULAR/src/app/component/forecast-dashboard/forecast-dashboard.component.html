@@ -1,0 +1,52 @@
+<div class="inventory-container container mt-4">
+
+  <h3 class="section-title text-center">📦 Inventory Forecast Dashboard</h3>
+
+  <!-- INPUT + BUTTON CARD -->
+  <div class="forecast-input-card shadow-sm mt-3 p-4 mx-auto">
+
+    <label class="input-label"><b>Forecast Period (Days)</b></label>
+
+    <input type="number" class="form-control mt-2"
+           [(ngModel)]="days"
+           placeholder="Enter number of days">
+
+    <button class="btn-generate mt-3 w-100" (click)="generateForecast()">
+      Generate Forecast
+    </button>
+
+  </div>
+
+  <!-- ERROR MESSAGE -->
+  <div class="alert alert-danger text-center mt-3" *ngIf="message">
+    {{ message }}
+  </div>
+
+  <!-- FORECAST TABLE -->
+  <div class="forecast-card mt-4" *ngIf="forecasts.length > 0">
+
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Current Stock</th>
+          <th>Forecasted Demand</th>
+          
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let f of forecasts">
+          <td>{{ f.productName }}</td>
+          <td>{{ f.currentStock }}</td>
+          <td>{{ f.forecastedDemand }}</td>
+
+          
+        </tr>
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>

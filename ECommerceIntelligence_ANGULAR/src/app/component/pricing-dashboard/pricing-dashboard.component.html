@@ -1,0 +1,46 @@
+<div class="pricing-container container mt-4">
+
+  <h3 class="dashboard-title text-center">📊 Admin Pricing Dashboard</h3>
+
+  <div class="alert alert-danger mt-3 text-center" *ngIf="message">
+    {{ message }}
+  </div>
+
+  <div class="pricing-card" *ngIf="products.length > 0">
+
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Category</th>
+          <th>Base Price</th>
+          <th>Current Price</th>
+          <th>Stock</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let p of products">
+          <td>{{ p.name }}</td>
+          <td>{{ p.category }}</td>
+          <td>₹{{ p.basePrice }}</td>
+          <td>₹{{ p.currentPrice }}</td>
+          <td>{{ p.stock }}</td>
+
+          <td>
+            <button class="btn-recalc" (click)="recalculatePrice(p.productId)">
+              Recalculate
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+  <div *ngIf="products.length === 0" class="alert alert-info text-center mt-3">
+    No products available.
+  </div>
+
+</div>

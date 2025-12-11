@@ -1,0 +1,25 @@
+<div class="container mt-4">
+
+  <h3 class="text-center section-title">⭐ Recommended For You</h3>
+
+  <div *ngIf="message" class="alert alert-info mt-3 text-center">
+    {{ message }}
+  </div>
+
+  <div class="row mt-4" *ngIf="recommendations.length > 0">
+
+    <div class="col-md-4 mb-3" *ngFor="let r of recommendations">
+      <div class="recommend-card shadow-sm p-3">
+
+        <h5 class="product-name">{{ r.productName }}</h5>
+
+        <p class="product-price">
+          <strong>Price:</strong> ₹{{ r.currentPrice }}
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>

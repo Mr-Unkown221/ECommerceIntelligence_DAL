@@ -1,0 +1,112 @@
+/* Page Wrapper */
+.approvals-container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 25px;
+}
+
+/* Title */
+.page-title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Card Container */
+.orders-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Table Layout */
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+  .orders-table thead {
+    background: #2c3e50;
+    color: white;
+  }
+
+  .orders-table th,
+  .orders-table td {
+    text-align: center;
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+
+  .orders-table tbody tr {
+    border-bottom: 1px solid #ddd;
+  }
+
+    .orders-table tbody tr:hover {
+      background: #eef3ff;
+      transition: 0.25s ease;
+    }
+
+/* Status Badge */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+  .status-badge.pending {
+    background: #f1c40f;
+    color: #000;
+  }
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-approve,
+.btn-reject {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.25s;
+}
+
+/* Confirm */
+.btn-approve {
+  background: #27ae60;
+  color: white;
+}
+
+  .btn-approve:hover {
+    background: #1e8c4d;
+  }
+
+/* Reject */
+.btn-reject {
+  background: #e74c3c;
+  color: white;
+}
+
+  .btn-reject:hover {
+    background: #c0392b;
+  }
+
+/* Empty State */
+.empty-box {
+  background: #ecf0f1;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 20px;
+}

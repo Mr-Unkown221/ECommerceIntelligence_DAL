@@ -1,0 +1,105 @@
+<div class="cart-container container mt-4">
+
+  <!-- ⭐ CART TITLE -->
+  <h3 class="section-title text-center">🛒 My Cart</h3>
+
+  <!-- EMPTY CART -->
+  <div *ngIf="cartItems.length === 0" class="empty-box">
+    Your cart is empty.
+  </div>
+
+  <!-- CART TABLE -->
+  <div class="cart-card" *ngIf="cartItems.length > 0">
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Total</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let item of cartItems">
+          <td>{{ item.name }}</td>
+          <td>₹ {{ item.price }}</td>
+          <td>{{ item.quantity }}</td>
+          <td>₹ {{ item.price * item.quantity }}</td>
+
+          <td>
+            <button class="btn-remove" (click)="removeItem(item.productId)">
+              Remove
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- TOTAL + BUTTONS -->
+    <div class="cart-actions">
+      <h5>Total: ₹ {{ totalAmount }}</h5>
+
+      <button class="btn-clear" (click)="clearCart()">Clear Cart</button>
+      <button class="btn-checkout" (click)="goToCheckout()">Checkout</button>
+    </div>
+  </div>
+
+  <!-- ----------------------------------------------------
+     ⭐ MY ORDERS SECTION
+     ---------------------------------------------------- -->
+
+  <h3 class="section-title text-center mt-5">📦 My Orders</h3>
+
+  <div *ngIf="myOrders.length === 0" class="empty-box mt-3">
+    You do not have any previous orders.
+  </div>
+
+  <div class="orders-card" *ngIf="myOrders.length > 0">
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>Date</th>
+          <th>Status</th>
+          <th>Payment</th>
+          <th>Address</th>
+          <th>Contact</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let order of myOrders">
+          <td>{{ order.orderId }}</td>
+          <td>{{ order.orderDate | date:'mediumDate' }}</td>
+
+          <td>
+            <span class="status-badge"
+                  [ngClass]="{
+                'pending': order.status === 'Pending',
+                'approved': order.status === 'Approved',
+                'rejected': order.status === 'Rejected'
+              }">
+              {{ order.status }}
+            </span>
+          </td>
+
+          <td>
+            <span class="payment-badge"
+                  [ngClass]="{
+                'paid': order.paymentStatus === 'Paid',
+                'not-paid': order.paymentStatus === 'NotPaid'
+              }">
+              {{ order.paymentStatus }}
+            </span>
+          </td>
+
+          <td>{{ order.deliveryAddress || '—' }}</td>
+          <td>{{ order.contactNumber || '—' }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>

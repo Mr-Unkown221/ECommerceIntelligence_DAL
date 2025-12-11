@@ -1,0 +1,171 @@
+/* Main Wrapper */
+.checkout-container {
+  max-width: 900px;
+}
+
+/* Title */
+.checkout-title {
+  font-weight: 700;
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Cart Summary Card */
+.cart-summary-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+/* Stylish Table */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+  .styled-table thead {
+    background: #2c3e50;
+    color: white;
+  }
+
+  .styled-table th,
+  .styled-table td {
+    padding: 12px;
+    font-size: 15px;
+    text-align: center;
+  }
+
+  .styled-table tbody tr {
+    border-bottom: 1px solid #ddd;
+  }
+
+    .styled-table tbody tr:hover {
+      background: #f4f7ff;
+      transition: 0.25s;
+    }
+
+/* Grand Total */
+.grand-total h5 {
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+.grand-total span {
+  color: #27ae60;
+  font-size: 18px;
+}
+
+/* Checkout Form Box */
+.checkout-form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+  /* Form Labels */
+  .checkout-form label {
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+
+  /* Form Controls */
+  .checkout-form .form-control {
+    height: 45px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1.5px solid #cfd6e4;
+    transition: 0.2s;
+  }
+
+    .checkout-form .form-control:focus {
+      border-color: #2c3e50;
+      box-shadow: 0 0 5px rgba(44, 62, 80, 0.4);
+    }
+
+textarea.form-control {
+  resize: none;
+}
+
+/* Place Order Button */
+.btn-place-order {
+  background: #27ae60;
+  padding: 10px 20px;
+  font-weight: 600;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+  .btn-place-order:hover {
+    background: #1e8c4d;
+    transform: translateY(-2px);
+  }
+/* FULL WIDTH CENTER WRAPPER */
+.checkout-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+/* FORM CARD BOX */
+.checkout-box {
+  width: 420px;
+  background: #ffffff;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+  /* LABEL */
+  .checkout-box label {
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 5px;
+    display: block;
+  }
+
+  /* INPUT FIELDS PERFECT UNIFORM */
+  .checkout-box .form-control {
+    width: 100%;
+    height: 45px;
+    border: 1.5px solid #cfd6e4;
+    border-radius: 8px;
+    font-size: 15px;
+    padding-left: 12px;
+    transition: 0.2s ease;
+  }
+
+  .checkout-box textarea.form-control {
+    height: auto;
+    resize: none;
+  }
+
+  /* FOCUS EFFECT */
+  .checkout-box .form-control:focus {
+    border-color: #3f51b5;
+    box-shadow: 0 0 5px rgba(63,81,181,0.4);
+  }
+
+/* SUBMIT BUTTON */
+.btn-submit {
+  background: #27ae60;
+  border: none;
+  padding: 10px 30px;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+  .btn-submit:hover {
+    background: #1e8c4d;
+    transform: translateY(-2px);
+  }

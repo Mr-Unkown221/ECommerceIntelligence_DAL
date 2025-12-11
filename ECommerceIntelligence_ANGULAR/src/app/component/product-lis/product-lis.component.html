@@ -1,0 +1,43 @@
+<div class="product-container container mt-4">
+
+  <h3 class="section-title text-center">🛍️ Product List</h3>
+
+  <!-- Go to Cart -->
+  <div class="text-end mb-3">
+    <a routerLink="/cart" class="btn-cart">
+      🛒 Go To Cart
+    </a>
+  </div>
+
+  <div class="product-card">
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let p of products">
+          <td>{{ p.name }}</td>
+          <td>{{ p.category }}</td>
+          <td>₹{{ p.currentPrice }}</td>
+          <td>{{ p.stock }}</td>
+
+          <td>
+            <button class="btn-buy"
+                    [disabled]="p.stock <= 0"
+                    (click)="buyProduct(p)">
+              Add To Cart
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>

@@ -1,0 +1,21 @@
+<div class="login-wrapper">
+
+  <div class="login-card">
+    <h3 class="text-center mb-3">Login</h3>
+
+    <div class="form-group mt-3">
+      <label>Email</label>
+      <input type="email" class="form-control" [(ngModel)]="email" placeholder="Enter your email">
+    </div>
+
+    <div class="form-group mt-3">
+      <label>Password</label>
+      <input type="password" class="form-control" [(ngModel)]="password" placeholder="Enter your password">
+    </div>
+
+    <button class="login-btn mt-4" (click)="login()">Login</button>
+
+    <p class="text-danger text-center mt-3">{{ message }}</p>
+  </div>
+
+</div>

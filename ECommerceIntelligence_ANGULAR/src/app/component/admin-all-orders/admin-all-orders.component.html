@@ -1,0 +1,65 @@
+<div class="orders-container">
+
+  <h2 class="page-title">📦 Admin – All Orders</h2>
+
+  <div class="orders-card" *ngIf="allOrders.length > 0">
+
+    <table class="orders-table">
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>User</th>
+          <th>Name</th>
+          <th>Date</th>
+        
+
+
+          <th>Address</th>
+          <th>Contact</th>
+          <th>Status</th>
+          <th>Payment</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let order of allOrders">
+
+          <td>{{ order.orderId }}</td>
+          <td>{{ order.userId }}</td>
+          <td>{{ order.customerName }}</td>
+          <td>{{ order.orderDate | date }}</td>
+         
+
+          <td>{{ order.deliveryAddress || '—' }}</td>
+          <td>{{ order.contactNumber || '—' }}</td>
+          <td>{{ order.status }}</td>
+
+          <td>
+            <span class="status-badge"
+                  [ngClass]="{
+          'paid': order.paymentStatus === 'Paid',
+          'not-paid': order.paymentStatus === 'NotPaid'
+        }">
+              {{ order.paymentStatus }}
+            </span>
+          </td>
+          <td>
+            <button class="approve-btn"
+                    (click)="markPaid(order.orderId)"
+                    [disabled]="order.paymentStatus === 'Paid'">
+              Mark Paid
+            </button>
+          </td>
+
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+  <div class="empty-info" *ngIf="allOrders.length === 0">
+    No orders available.
+  </div>
+
+</div>

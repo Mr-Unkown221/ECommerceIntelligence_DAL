@@ -1,0 +1,87 @@
+/* Container */
+.inventory-container {
+  max-width: 1100px;
+}
+
+/* Title */
+.section-title {
+  font-weight: 700;
+  font-size: 26px;
+  color: #2c3e50;
+}
+
+/* Forecast Input Card */
+.forecast-input-card {
+  background: #ffffff;
+  width: 350px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.input-label {
+  font-size: 16px;
+}
+
+/* Input Field */
+.forecast-input-card .form-control {
+  height: 45px;
+  border-radius: 8px;
+  border: 1.5px solid #cfd6e4;
+  font-size: 15px;
+}
+
+  .forecast-input-card .form-control:focus {
+    border-color: #3f51b5;
+    box-shadow: 0 0 5px rgba(63,81,181,0.4);
+  }
+
+/* Generate Button */
+.btn-generate {
+  background: #27ae60;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+  .btn-generate:hover {
+    background: #1e8c4d;
+    transform: translateY(-2px);
+  }
+
+/* Forecast Table */
+.forecast-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Styled Table */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+  .styled-table thead {
+    background: #2c3e50;
+    color: white;
+  }
+
+  .styled-table th,
+  .styled-table td {
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+  }
+
+  .styled-table tbody tr {
+    border-bottom: 1px solid #ddd;
+  }
+
+    .styled-table tbody tr:hover {
+      background: #eef4ff;
+      transition: 0.25s ease;
+    }

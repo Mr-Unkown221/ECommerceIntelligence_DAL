@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerceIntelligence_DAL", "ECommerceIntelligence_DAL\ECommerceIntelligence_DAL.csproj", "{BEF573CE-63DF-456A-BA3E-65DD14ABE93D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerceIntelligence_WebServices", "ECommerceIntelligence_WebServices\ECommerceIntelligence_WebServices.csproj", "{7941892E-988F-454A-AFF2-FF23EA87B0F3}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "ECommerceIntelligence_ANGULAR", "..\ECommerceIntelligence_ANGULAR\", "{384E92ED-E582-C085-4EA6-0ECE080F3707}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_51536"
+		Debug.AspNetCompiler.PhysicalPath = "..\ECommerceIntelligence_ANGULAR\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_51536\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_51536"
+		Release.AspNetCompiler.PhysicalPath = "..\ECommerceIntelligence_ANGULAR\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_51536\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "51536"
+		SlnRelativePath = "..\ECommerceIntelligence_ANGULAR\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BEF573CE-63DF-456A-BA3E-65DD14ABE93D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEF573CE-63DF-456A-BA3E-65DD14ABE93D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEF573CE-63DF-456A-BA3E-65DD14ABE93D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEF573CE-63DF-456A-BA3E-65DD14ABE93D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7941892E-988F-454A-AFF2-FF23EA87B0F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7941892E-988F-454A-AFF2-FF23EA87B0F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7941892E-988F-454A-AFF2-FF23EA87B0F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7941892E-988F-454A-AFF2-FF23EA87B0F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{384E92ED-E582-C085-4EA6-0ECE080F3707}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{384E92ED-E582-C085-4EA6-0ECE080F3707}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{384E92ED-E582-C085-4EA6-0ECE080F3707}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{384E92ED-E582-C085-4EA6-0ECE080F3707}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F386677B-A944-4864-B780-9A8054FC233D}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+@ECommerceIntelligence_WebServices_HostAddress = http://localhost:5062
+
+GET {{ECommerceIntelligence_WebServices_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

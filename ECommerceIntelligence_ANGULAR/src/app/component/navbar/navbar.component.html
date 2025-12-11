@@ -1,0 +1,55 @@
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar px-4">
+
+  <a class="navbar-brand fw-bold" href="#">
+    <span class="brand-highlight">E-Commerce</span> I
+  </a>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="mainNav">
+
+    <ul class="navbar-nav ms-auto d-flex flex-row align-items-center gap-3">
+
+      <!-- CUSTOMER -->
+      <li class="nav-item" *ngIf="role === 'Customer'">
+        <a class="nav-link nav-modern" routerLink="/products">Products</a>
+      </li>
+
+      <li class="nav-item" *ngIf="role === 'Customer'">
+        <a class="nav-link nav-modern" routerLink="/recommendations">Recommendations</a>
+      </li>
+
+      <li class="nav-item" *ngIf="role === 'Customer'">
+        <a class="nav-link nav-modern" routerLink="/cart">🛒 Cart</a>
+      </li>
+
+      <!-- ADMIN -->
+      <li class="nav-item" *ngIf="role === 'Admin'">
+        <a class="nav-link nav-modern" routerLink="/admin-pricing">Pricing</a>
+      </li>
+
+      <li class="nav-item" *ngIf="role === 'Admin'">
+        <a class="nav-link nav-modern" routerLink="/admin-orders">📦 Approvals</a>
+      </li>
+
+      <li class="nav-item" *ngIf="role === 'Admin'">
+        <a class="nav-link nav-modern" routerLink="/admin-all-orders">📄 All Orders</a>
+      </li>
+
+      <!-- INVENTORY MANAGER -->
+      <li class="nav-item" *ngIf="role === 'InventoryManager'">
+        <a class="nav-link nav-modern" routerLink="/inventory-forecast">Forecast</a>
+      </li>
+
+      <!-- LOGOUT -->
+      <li class="nav-item">
+        <button class="btn-logout" (click)="logout()">Logout</button>
+      </li>
+
+    </ul>
+
+  </div>
+
+</nav>

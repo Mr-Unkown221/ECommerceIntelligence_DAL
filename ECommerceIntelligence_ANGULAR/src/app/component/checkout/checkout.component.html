@@ -1,0 +1,79 @@
+<div class="checkout-container container mt-4">
+
+  <h3 class="checkout-title text-center">✅ Checkout</h3>
+
+  <!-- CART SUMMARY CARD -->
+  <div class="cart-summary-card" *ngIf="cartItems.length > 0">
+
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let item of cartItems">
+          <td>{{ item.name }}</td>
+          <td>₹ {{ item.price }}</td>
+          <td>{{ item.quantity }}</td>
+          <td>₹ {{ item.price * item.quantity }}</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="grand-total text-end">
+      <h5>Grand Total: <span>₹ {{ totalAmount }}</span></h5>
+    </div>
+  </div>
+
+  <hr />
+
+  <!-- ADDRESS, CONTACT & PAYMENT FORM -->
+  <div class="checkout-wrapper">
+
+    <div class="checkout-box">
+
+      <h3 class="text-center mb-4">🧾 Checkout Details</h3>
+
+      <!-- Delivery Address -->
+      <div class="form-group">
+        <label>Delivery Address</label>
+        <textarea class="form-control"
+                  [(ngModel)]="deliveryAddress"
+                  rows="3"
+                  placeholder="Enter full delivery address"></textarea>
+      </div>
+
+      <!-- Contact Number -->
+      <div class="form-group mt-3">
+        <label>Contact Number</label>
+        <input type="text"
+               class="form-control"
+               [(ngModel)]="contactNumber"
+               placeholder="Enter your mobile number" />
+      </div>
+
+      <!-- Payment -->
+      <div class="form-group mt-3">
+        <label>Select Payment Method</label>
+        <select class="form-control" [(ngModel)]="paymentMethod">
+          <option value="">-- Select Payment --</option>
+          <option value="COD">Cash On Delivery</option>
+          <option value="ONLINE">Online Payment</option>
+        </select>
+      </div>
+
+      <!-- Button -->
+      <div class="text-center mt-4">
+        <button class="btn-submit" (click)="placeOrder()">
+          Place Order
+        </button>
+      </div>
+
+    </div>
+
+  </div>

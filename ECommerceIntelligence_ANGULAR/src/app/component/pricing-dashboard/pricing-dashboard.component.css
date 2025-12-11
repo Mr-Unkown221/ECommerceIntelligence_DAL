@@ -1,0 +1,64 @@
+/* Main Container */
+.pricing-container {
+  max-width: 1100px;
+}
+
+/* Title */
+.dashboard-title {
+  font-weight: 700;
+  font-size: 26px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Card */
+.pricing-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Modern Table */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+  .styled-table thead {
+    background: #2c3e50;
+    color: white;
+  }
+
+  .styled-table th,
+  .styled-table td {
+    padding: 12px;
+    font-size: 15px;
+    text-align: center;
+  }
+
+  .styled-table tbody tr {
+    border-bottom: 1px solid #ddd;
+  }
+
+    .styled-table tbody tr:hover {
+      background: #eef3ff;
+      transition: 0.25s ease;
+    }
+
+/* Button Style */
+.btn-recalc {
+  background: #f39c12;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+  .btn-recalc:hover {
+    background: #d68910;
+    transform: translateY(-2px);
+  }
